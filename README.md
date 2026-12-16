@@ -44,6 +44,9 @@ AKStream.Next 是面向视频监控、流媒体接入和实时音视频场景的
 | RTSP 与流媒体播放 | 按地址接入视频，查看流状态并选择适合浏览器与网络的播放方式。 | [RTSP 接入](https://github.com/chatop2020/AKStream.Next/wiki/zh-CN--devices--rtsp)、[实时观看](https://github.com/chatop2020/AKStream.Next/wiki/zh-CN--video--live) |
 | 设备控制 | 云台方向、缩放、预置位、图像参数与语音对讲；按协议及设备能力提供操作。 | [设备控制](https://github.com/chatop2020/AKStream.Next/wiki/zh-CN--devices--control) |
 | 录像与存储 | 自动/手工录像、录像计划、存储目录、录像查询、回放、下载、裁剪和文件管理。 | [录像](https://github.com/chatop2020/AKStream.Next/wiki/zh-CN--video--recording)、[回放与裁剪](https://github.com/chatop2020/AKStream.Next/wiki/zh-CN--video--playback) |
+| HA 主备与就绪 | 区分成员角色、业务就绪、协调服务、VIP 和可选功能授权，按诊断结果处理。 | [主备配置](https://github.com/chatop2020/AKStream.Next/wiki/zh-CN--deployment--ha-database-writer) · [就绪排障](https://github.com/chatop2020/AKStream.Next/wiki/zh-CN--operations--ha-readiness) |
+| PostgreSQL 与向量服务 | 选择业务库和向量库，核对数据库扩展、Schema 和索引方式。 | [pgvector 检查清单](https://github.com/chatop2020/AKStream.Next/wiki/zh-CN--deployment--pgvector) |
+| 录像存储策略 | 核对 MinIO、RustFS、录像计划、本地空间和裁剪成品。 | [存储与迁移](https://github.com/chatop2020/AKStream.Next/wiki/zh-CN--deployment--recording-storage) |
 | AI 录像智能检索 | 输入文字或参考图片，按通道、时间、相似度和结果数量查找已索引内容，查看缩略图并跳到命中时刻播放。 | [图文搜视频](https://github.com/chatop2020/AKStream.Next/wiki/zh-CN--video--intelligent-search) |
 | 截图与视频墙 | 周期截图查询与下载、独立视频墙、节目编排和多路画面展示。 | [周期截图](https://github.com/chatop2020/AKStream.Next/wiki/zh-CN--video--snapshots)、[视频墙](https://github.com/chatop2020/AKStream.Next/wiki/zh-CN--video--display-wall) |
 | RTC 音视频协作 | 会议/房间、成员与媒体管理、摄像头/麦克风、屏幕共享、聊天/白板和会议录制与回放；终端兼容性按对应 SDK 与设备验收。 | [RTC 使用](https://github.com/chatop2020/AKStream.Next/wiki/zh-CN--video--rtc)、[录制与回放](https://github.com/chatop2020/AKStream.Next/wiki/zh-CN--sdk--recording) |
@@ -122,6 +125,9 @@ Start with one server and one camera, complete setup, and verify the first video
 | RTSP and streaming playback | Connect video URLs, inspect stream state, and select a playback method suitable for the browser and network. | [RTSP](https://github.com/chatop2020/AKStream.Next/wiki/en-US--devices--rtsp), [Live viewing](https://github.com/chatop2020/AKStream.Next/wiki/en-US--video--live) |
 | Device control | PTZ movement and zoom, presets, imaging parameters, and talkback according to protocol and device support. | [Device control](https://github.com/chatop2020/AKStream.Next/wiki/en-US--devices--control) |
 | Recording and storage | Manual and scheduled recording, storage locations, search, playback, download, clipping, and file management. | [Recording](https://github.com/chatop2020/AKStream.Next/wiki/en-US--video--recording), [Playback](https://github.com/chatop2020/AKStream.Next/wiki/en-US--video--playback) |
+| HA and readiness | Check roles, traffic readiness, coordination, VIP and optional feature warnings. | [HA configuration](https://github.com/chatop2020/AKStream.Next/wiki/en-US--deployment--ha-database-writer) · [Readiness troubleshooting](https://github.com/chatop2020/AKStream.Next/wiki/en-US--operations--ha-readiness) |
+| PostgreSQL and vectors | Choose application and vector databases and verify extensions, schemas and query modes. | [pgvector checklist](https://github.com/chatop2020/AKStream.Next/wiki/en-US--deployment--pgvector) |
+| Recording storage | Review MinIO, RustFS, recording plan limits, local space and clip output. | [Storage and migration](https://github.com/chatop2020/AKStream.Next/wiki/en-US--deployment--recording-storage) |
 | AI recording search | Search indexed content with text or a reference image; filter by channel, time, similarity, and result count, then view thumbnails and play the matching moment. | [Image/text search](https://github.com/chatop2020/AKStream.Next/wiki/en-US--video--intelligent-search) |
 | Snapshots and video walls | Periodic snapshot retrieval and download, independent video walls, program scheduling, and multiple video views. | [Snapshots](https://github.com/chatop2020/AKStream.Next/wiki/en-US--video--snapshots), [Video walls](https://github.com/chatop2020/AKStream.Next/wiki/en-US--video--display-wall) |
 | RTC collaboration | Rooms/meetings, participants and media, cameras and microphones, screen sharing, chat/whiteboards, meeting recording, and playback; validate each target SDK and device. | [RTC](https://github.com/chatop2020/AKStream.Next/wiki/en-US--video--rtc), [Meeting recording](https://github.com/chatop2020/AKStream.Next/wiki/en-US--sdk--recording) |
@@ -162,4 +168,4 @@ See [compatibility](https://github.com/chatop2020/AKStream.Next/wiki/en-US--refe
 
 This repository distributes official packages and public product documentation. Refer to the website for software use, feature licensing, and support terms. Public repository access does not grant rights to the product source code or other assets.
 
-<!-- documentation-version: 1.0.0.190; wiki-commit: 3fa6195a92e44459f704b87d31057fc54a322087 -->
+<!-- documentation-version: 1.0.0.190; wiki-commit: 39e03fb7dec8950f4a65c1d595bbce748f087bf7 -->
