@@ -168,4 +168,4 @@ See [compatibility](https://github.com/chatop2020/AKStream.Next/wiki/en-US--refe
 
 This repository distributes official packages and public product documentation. Refer to the website for software use, feature licensing, and support terms. Public repository access does not grant rights to the product source code or other assets.
 
-<!-- documentation-version: 1.0.1.11; wiki-commit: 72f958c7efbb08646d0426b588c347ae2d09b6dd -->
+<!-- documentation-version: 1.0.1.12; wiki-commit: 0b024a4df6333e04690b1bfa94568445948920b8 -->
